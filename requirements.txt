@@ -1,0 +1,7 @@
+requests
+numpy
+sounddevice
+fastapi
+uvicorn
+faster-whisper
+argostranslate

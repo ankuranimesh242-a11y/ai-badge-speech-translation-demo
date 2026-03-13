@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+venv/
+.venv/
+env/
+
+*.wav
+*.mp3
+*.m4a
+
+last_recording.wav
+stt_test_recording.wav
+
+.env
